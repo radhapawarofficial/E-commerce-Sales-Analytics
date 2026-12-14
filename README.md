@@ -4,6 +4,7 @@ An interactive Power BI dashboard that turns raw e-commerce order records into a
 
 ![Dashboard overview](images/dashboard-overview.png)
 <img width="836" height="499" alt="image" src="https://github.com/user-attachments/assets/dedde79e-b821-4861-b24d-d89d35353a3a" />
+<img width="774" height="476" alt="image" src="https://github.com/user-attachments/assets/8dcb5867-058b-4fb3-9705-3dfcabc08925" />
 
 ## Contents
 
